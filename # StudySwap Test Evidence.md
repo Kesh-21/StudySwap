@@ -1,4 +1,4 @@
-# StudySwap Test Evidence
+StudySwap Test Evidence
 
 ## 1. Health Check
 
